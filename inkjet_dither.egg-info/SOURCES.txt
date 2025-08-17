@@ -1,0 +1,9 @@
+pyproject.toml
+inkjet_dither/__init__.py
+inkjet_dither/dither.py
+inkjet_dither/filters.py
+inkjet_dither/patterns.py
+inkjet_dither.egg-info/PKG-INFO
+inkjet_dither.egg-info/SOURCES.txt
+inkjet_dither.egg-info/dependency_links.txt
+inkjet_dither.egg-info/top_level.txt

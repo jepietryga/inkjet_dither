@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkjet_dither"
+version = "1.0.0"
+license = { text = "Creative Commons Attribution-Noncommercial-Share Alike license" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["inkjet_dither"]

@@ -1,0 +1,6 @@
+pyproject.toml
+sample_script.py
+sample_script.egg-info/PKG-INFO
+sample_script.egg-info/SOURCES.txt
+sample_script.egg-info/dependency_links.txt
+sample_script.egg-info/top_level.txt
